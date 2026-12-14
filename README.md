@@ -1,31 +1,33 @@
-# AIO Sales System
+# AIO Sales System v4.0.7 — NO MESSENGER
 
-**Version:** 4.0.7  
-**Edition:** NO MESSENGER  
-**Platform:** Windows desktop (Electron)
+AIO Sales System is a Windows desktop Point-of-Sale application designed to simplify sales management, inventory tracking, and product costing.
 
-AIO Sales System is a direct desktop point-of-sale application.
-
-## Version 4.0.7 highlights
-
-The supplied package metadata describes this release as including:
-
-- Messenger/webview functionality omitted.
+### Features
+- NO MESSENGER edition.
 - Stable inventory deduction.
-- Permanent one-time licensing.
+- License key and activation support.
 - Persistent per-item packaging costs.
 - Persistent per-item labor costs.
-- Persistent per-item other direct costs.
+- Persistent additional direct costs.
 
-## License keys
+### Installation Instructions
+1. Download `dist.zip`.
+2. Extract the entire ZIP file.
+3. Open the extracted `dist` folder.
+4. Run `AIO Sales System.exe`.
+5. Follow the activation instructions when prompted.
 
-For license key inquiries or to request a license, contact **[ryepasco@gmail.com](mailto:ryepasco@gmail.com)**.
+**Important:** Keep all application files and folders together. Do not move the executable outside the `dist` folder.
 
-## Running the application
+### License Keys and Activation
 
-When a reviewed Windows distribution is published:
+For any license key requests, activation keys, activation assistance, or licensing inquiries, please contact:
 
-1. Download and extract the complete distribution.
-2. Keep the executable and its supporting runtime/resource files together.
-3. Launch **AIO Sales System.exe**.
-4. Complete activation when prompted on an installation that is not already licensed.
+**Email:** ryepasco@gmail.com
+
+### Release Information
+- Version: 4.0.7
+- Edition: NO MESSENGER
+- Platform: Windows Desktop
+
+Thank you for using AIO Sales System!
